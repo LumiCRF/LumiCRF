@@ -11,7 +11,7 @@ Based in Nigeria. Undeterred by that.
 ## What I'm working with
 
 - **Networking** — CCNA certified
-- **Security** — Cisco CyberOps Associate (finishing May 2025)
+- **Security** — Cisco CyberOps Associate (finishing August 2025)
 - **OS** — Linux (daily driver in the lab)
 - **Languages** — Python, JavaScript, TypeScript (basics, growing)
 - **Lab** — VirtualBox home lab, Kali Linux, building hands-on
